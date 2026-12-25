@@ -1,5 +1,5 @@
 /*
- * Problem   : Maximum Nesting Depth of Paranthesis
+ * Problem   : Maximum Nesting Depth of Parenthesis
  * Sheets    : Striver A2Z #116 (Step 5.2: Medium String Problems)
  * Practice  : https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/
  *
