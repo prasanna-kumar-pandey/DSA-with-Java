@@ -1,3 +1,5 @@
+![DSA with Java cover: a tree of 648 nodes](images/cover.png)
+
 # ☕ DSA with Java — Striver A2Z + Love Babbar 450
 
 Complete, **tested** Java solutions to **every question** of the two most popular DSA sheets:
@@ -79,7 +81,7 @@ Tip: read the question in the header, try it yourself first, then compare with t
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, M.Tech (Electrical Engineering), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
+**Prasanna Kumar Pandey**, M.Tech (Electrical Engineering), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
 ### More courses by me
 
@@ -92,6 +94,7 @@ Tip: read the question in the header, try it yourself first, then compare with t
 | [C-Programming-Zero-to-Advanced](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) | C |
 | [SQL-Zero-to-Advanced](https://github.com/prasanna6110/SQL-Zero-to-Advanced) | SQL |
 | [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) | MATLAB |
+| [AgentML-Studio](https://github.com/prasanna6110/AgentML-Studio) | Multi-agent AutoML and RAG app |
 
 ⭐ If this repo helps you, please give it a star!
 
