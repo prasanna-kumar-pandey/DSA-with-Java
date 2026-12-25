@@ -6,7 +6,7 @@ Questions are in one line: a Striver question, then a Love Babbar question, and 
 
 | # | Question | Sheets | Java file |
 |---|----------|--------|-----------|
-| 1 | Remove outermost Paranthesis | Striver #108 | [`Q001_RemoveOutermostParentheses.java`](Q001_RemoveOutermostParentheses.java) |
+| 1 | Remove outermost Parenthesis | Striver #108 | [`Q001_RemoveOutermostParentheses.java`](Q001_RemoveOutermostParentheses.java) |
 | 2 | Reverse a String | Babbar #47 | [`Q002_ReverseString.java`](Q002_ReverseString.java) |
 | 3 | Reverse words in a given string / Palindrome Check | Striver #109 · Striver #122 | [`Q003_ReverseWords.java`](Q003_ReverseWords.java) |
 | 4 | Find Duplicate characters in a string | Babbar #49 | [`Q004_DuplicateCharacters.java`](Q004_DuplicateCharacters.java) |
@@ -22,7 +22,7 @@ Questions are in one line: a Striver question, then a Love Babbar question, and 
 | 14 | Split the Binary string into two substring with equal 0’s and 1’s | Babbar #58 | [`Q014_SplitBinaryEqual.java`](Q014_SplitBinaryEqual.java) |
 | 15 | Sort Characters by frequency | Striver #115 | [`Q015_SortCharactersByFrequency.java`](Q015_SortCharactersByFrequency.java) |
 | 16 | Word Wrap Problem [VERY IMP]. | Babbar #59 · Babbar #430 | [`Q016_WordWrap.java`](Q016_WordWrap.java) |
-| 17 | Maximum Nesting Depth of Paranthesis | Striver #116 | [`Q017_MaxNestingDepthParentheses.java`](Q017_MaxNestingDepthParentheses.java) |
+| 17 | Maximum Nesting Depth of Parenthesis | Striver #116 | [`Q017_MaxNestingDepthParentheses.java`](Q017_MaxNestingDepthParentheses.java) |
 | 18 | Find next greater number with same set of digits. [Very Very IMP] | Babbar #61 | [`Q018_NextGreaterSameDigits.java`](Q018_NextGreaterSameDigits.java) |
 | 19 | Roman Number to Integer and vice versa | Striver #117 · Babbar #72 | [`Q019_RomanToInteger.java`](Q019_RomanToInteger.java) |
 | 20 | Convert a Sentence into its equivalent mobile numeric keypad sequence. | Babbar #66 | [`Q020_SentenceToKeypad.java`](Q020_SentenceToKeypad.java) |
@@ -55,7 +55,7 @@ Questions are in one line: a Striver question, then a Love Babbar question, and 
 
 ## 📝 Questions in detail
 
-### 1. Remove outermost Paranthesis  ·  Striver #108
+### 1. Remove outermost Parenthesis  ·  Striver #108
 
 A valid parentheses string is split into primitive parts (non-empty valid strings that cannot be split further). Remove the outermost pair of every primitive part, e.g. "(()())(())" → "()()()".
 
@@ -183,7 +183,7 @@ Words of given lengths must be written in order on lines of width k (one space b
 
 **Complexity:** Time O(n²), Space O(n)  ·  **Code:** [`Q016_WordWrap.java`](Q016_WordWrap.java)
 
-### 17. Maximum Nesting Depth of Paranthesis  ·  Striver #116
+### 17. Maximum Nesting Depth of Parenthesis  ·  Striver #116
 
 Return the maximum nesting depth of the parentheses in a valid expression like "(1+(2*3)+((8)/4))+1" (answer 3).
 
