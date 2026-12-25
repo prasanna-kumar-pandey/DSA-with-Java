@@ -1,5 +1,5 @@
 /*
- * Problem   : Check for balanced paranthesis
+ * Problem   : Check for balanced parenthesis
  * Sheets    : Striver A2Z #203 (Step 9.1: Learning) · Love Babbar 450 #62 (String) · Love Babbar 450 #278 (Stacks & Queues)
  * Practice  : https://leetcode.com/problems/valid-parentheses/
  *

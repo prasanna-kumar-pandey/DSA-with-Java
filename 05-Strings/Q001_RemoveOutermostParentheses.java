@@ -1,5 +1,5 @@
 /*
- * Problem   : Remove outermost Paranthesis
+ * Problem   : Remove outermost Parenthesis
  * Sheets    : Striver A2Z #108 (Step 5.1: Basic and Easy String Problems)
  * Practice  : https://leetcode.com/problems/remove-outermost-parentheses/
  *
