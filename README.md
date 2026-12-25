@@ -1,3 +1,5 @@
+![DSA with Java course banner](images/banner.png)
+
 # ☕ DSA with Java — Striver A2Z + Love Babbar 450
 
 Complete, **tested** Java solutions to **every question** of the two most popular DSA sheets:
@@ -56,6 +58,8 @@ Get-ChildItem -Recurse -Filter *.java 16-Dynamic-Programming | ForEach-Object { 
 ✅ All 648 programs compile with `javac -Xlint:all` without a single warning and pass their own tests.
 
 ## 🗺️ Suggested study plan (about 6 months)
+
+![How the questions are spread across topics](images/roadmap.png)
 
 | Weeks | Folders |
 |-------|---------|
