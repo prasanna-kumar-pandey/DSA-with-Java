@@ -1,5 +1,3 @@
-![DSA with Java course banner](images/banner.png)
-
 # ☕ DSA with Java — Striver A2Z + Love Babbar 450
 
 Complete, **tested** Java solutions to **every question** of the two most popular DSA sheets:
@@ -59,8 +57,6 @@ Get-ChildItem -Recurse -Filter *.java 16-Dynamic-Programming | ForEach-Object { 
 
 ## 🗺️ Suggested study plan (about 6 months)
 
-![How the questions are spread across topics](images/roadmap.png)
-
 | Weeks | Folders |
 |-------|---------|
 | 1–2 | 01–02: Basics, maths, patterns, hashing, sorting |
@@ -89,12 +85,11 @@ Tip: read the question in the header, try it yourself first, then compare with t
 
 | Repository | Topic |
 |------------|-------|
-| [Python-Zero-to-Ultra-Advanced](https://github.com/prasanna6110/Python-Zero-to-Ultra-Advanced) | Python, day-wise |
+| [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) | Python, day-wise |
 | [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) | Machine Learning |
 | [Java-Zero-to-Advanced](https://github.com/prasanna6110/Java-Zero-to-Advanced) | Java language |
 | [CPP-Zero-to-Advanced](https://github.com/prasanna6110/CPP-Zero-to-Advanced) | C++ |
 | [C-Programming-Zero-to-Advanced](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) | C |
-| [JavaScript-Zero-to-Advanced](https://github.com/prasanna6110/JavaScript-Zero-to-Advanced) | JavaScript |
 | [SQL-Zero-to-Advanced](https://github.com/prasanna6110/SQL-Zero-to-Advanced) | SQL |
 | [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) | MATLAB |
 
