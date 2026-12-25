@@ -14,7 +14,7 @@ Questions are in one line: a Striver question, then a Love Babbar question, and 
 | 6 | Maximum trains for which stoppage can be provided | Babbar #225 | [`Q006_MaxTrainsStoppage.java`](Q006_MaxTrainsStoppage.java) |
 | 7 | Lemonade Change | Striver #261 | [`Q007_LemonadeChange.java`](Q007_LemonadeChange.java) |
 | 8 | Buy Maximum Stocks if i stocks can be bought on i-th day | Babbar #227 | [`Q008_BuyMaximumStocks.java`](Q008_BuyMaximumStocks.java) |
-| 9 | Valid Paranthesis Checker | Striver #262 | [`Q009_ValidParenthesisString.java`](Q009_ValidParenthesisString.java) |
+| 9 | Valid Parenthesis Checker | Striver #262 | [`Q009_ValidParenthesisString.java`](Q009_ValidParenthesisString.java) |
 | 10 | Find the minimum and maximum amount to buy all N candies | Babbar #228 | [`Q010_CandyStoreMinMax.java`](Q010_CandyStoreMinMax.java) |
 | 11 | N meetings in one room | Striver #263 · Babbar #219 · Babbar #232 | [`Q011_NMeetingsOneRoom.java`](Q011_NMeetingsOneRoom.java) |
 | 12 | Minimize Cash Flow among a given set of friends who have borrowed money from each other | Babbar #229 · Babbar #371 | [`Q012_MinimizeCashFlow.java`](Q012_MinimizeCashFlow.java) |
@@ -114,7 +114,7 @@ On day i (1-based) the stock price is price[i] and at most i stocks can be bough
 
 **Complexity:** Time O(n log n), Space O(n)  ·  **Code:** [`Q008_BuyMaximumStocks.java`](Q008_BuyMaximumStocks.java)
 
-### 9. Valid Paranthesis Checker  ·  Striver #262
+### 9. Valid Parenthesis Checker  ·  Striver #262
 
 A string has '(', ')' and '*', where '*' may be '(', ')' or empty. Is it a valid parentheses string?
 
