@@ -1,5 +1,5 @@
 /*
- * Problem   : Valid Paranthesis Checker
+ * Problem   : Valid Parenthesis Checker
  * Sheets    : Striver A2Z #262 (Step 12.1: Easy Problems)
  * Practice  : https://leetcode.com/problems/valid-parenthesis-string/
  *
