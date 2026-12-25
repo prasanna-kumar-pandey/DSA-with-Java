@@ -18,7 +18,7 @@ Questions are in one line: a Striver question, then a Love Babbar question, and 
 | 10 | Arithmetic Expression evaluation | Babbar #283 | [`Q010_ExpressionEvaluation.java`](Q010_ExpressionEvaluation.java) |
 | 11 | Implement queue using Linkedlist | Striver #202 | [`Q011_QueueUsingLinkedList.java`](Q011_QueueUsingLinkedList.java) |
 | 12 | Evaluation of Postfix expression | Babbar #284 | [`Q012_PostfixEvaluation.java`](Q012_PostfixEvaluation.java) |
-| 13 | Check for balanced paranthesis | Striver #203 · Babbar #62 · Babbar #278 | [`Q013_BalancedParentheses.java`](Q013_BalancedParentheses.java) |
+| 13 | Check for balanced parenthesis | Striver #203 · Babbar #62 · Babbar #278 | [`Q013_BalancedParentheses.java`](Q013_BalancedParentheses.java) |
 | 14 | Length of the Longest Valid Substring | Babbar #290 | [`Q014_LongestValidParentheses.java`](Q014_LongestValidParentheses.java) |
 | 15 | Implement Min Stack | Striver #204 · Babbar #280 | [`Q015_MinStack.java`](Q015_MinStack.java) |
 | 16 | Expression contains redundant bracket or not | Babbar #291 | [`Q016_RedundantBrackets.java`](Q016_RedundantBrackets.java) |
@@ -168,7 +168,7 @@ Evaluate a postfix expression of single-digit operands and + − * /.
 
 **Complexity:** Time O(n), Space O(n)  ·  **Code:** [`Q012_PostfixEvaluation.java`](Q012_PostfixEvaluation.java)
 
-### 13. Check for balanced paranthesis  ·  Striver #203 · Babbar #62 · Babbar #278
+### 13. Check for balanced parenthesis  ·  Striver #203 · Babbar #62 · Babbar #278
 
 Check whether a string of brackets ()[]{} is balanced.
 
