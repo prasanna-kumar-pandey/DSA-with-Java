@@ -1,5 +1,5 @@
 /*
- * Problem   : Generate Paranthesis
+ * Problem   : Generate Parenthesis
  * Sheets    : Striver A2Z #160 (Step 7.2: Subsequences Pattern)
  * Practice  : https://leetcode.com/problems/generate-parentheses/
  *
