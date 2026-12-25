@@ -81,7 +81,7 @@ Tip: read the question in the header, try it yourself first, then compare with t
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD scholar (Electrical Engineering), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
 ### More courses by me
 
