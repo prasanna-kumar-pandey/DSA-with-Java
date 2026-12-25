@@ -109,7 +109,7 @@
 | 105 | Minimize Max Distance to Gas Station | Step 4.3: Find Answers by BS in Search Space | [Q049_MinimizeMaxGasStationDistance](04-Binary-Search-Searching-and-Sorting/Q049_MinimizeMaxGasStationDistance.java) |
 | 106 | Median of 2 sorted arrays | Step 4.3: Find Answers by BS in Search Space | [Q044_MedianTwoSortedArrays](04-Binary-Search-Searching-and-Sorting/Q044_MedianTwoSortedArrays.java) |
 | 107 | Kth element of 2 sorted arrays | Step 4.3: Find Answers by BS in Search Space | [Q050_KthElementTwoSortedArrays](04-Binary-Search-Searching-and-Sorting/Q050_KthElementTwoSortedArrays.java) |
-| 108 | Remove outermost Paranthesis | Step 5.1: Basic and Easy String Problems | [Q001_RemoveOutermostParentheses](05-Strings/Q001_RemoveOutermostParentheses.java) |
+| 108 | Remove outermost Parenthesis | Step 5.1: Basic and Easy String Problems | [Q001_RemoveOutermostParentheses](05-Strings/Q001_RemoveOutermostParentheses.java) |
 | 109 | Reverse words in a given string / Palindrome Check | Step 5.1: Basic and Easy String Problems | [Q003_ReverseWords](05-Strings/Q003_ReverseWords.java) |
 | 110 | Largest odd number in a string | Step 5.1: Basic and Easy String Problems | [Q005_LargestOddNumberInString](05-Strings/Q005_LargestOddNumberInString.java) |
 | 111 | Longest Common Prefix | Step 5.1: Basic and Easy String Problems | [Q007_LongestCommonPrefix](05-Strings/Q007_LongestCommonPrefix.java) |
@@ -117,7 +117,7 @@
 | 113 | check whether one string is a rotation of another | Step 5.1: Basic and Easy String Problems | [Q011_RotateString](05-Strings/Q011_RotateString.java) |
 | 114 | Check if two strings are anagram of each other | Step 5.1: Basic and Easy String Problems | [Q013_ValidAnagram](05-Strings/Q013_ValidAnagram.java) |
 | 115 | Sort Characters by frequency | Step 5.2: Medium String Problems | [Q015_SortCharactersByFrequency](05-Strings/Q015_SortCharactersByFrequency.java) |
-| 116 | Maximum Nesting Depth of Paranthesis | Step 5.2: Medium String Problems | [Q017_MaxNestingDepthParentheses](05-Strings/Q017_MaxNestingDepthParentheses.java) |
+| 116 | Maximum Nesting Depth of Parenthesis | Step 5.2: Medium String Problems | [Q017_MaxNestingDepthParentheses](05-Strings/Q017_MaxNestingDepthParentheses.java) |
 | 117 | Roman Number to Integer and vice versa | Step 5.2: Medium String Problems | [Q019_RomanToInteger](05-Strings/Q019_RomanToInteger.java) |
 | 118 | Implement Atoi | Step 5.2: Medium String Problems | [Q021_StringToIntegerAtoi](05-Strings/Q021_StringToIntegerAtoi.java) |
 | 119 | Count Number of Substrings | Step 5.2: Medium String Problems | [Q023_CountSubstringsKDistinct](05-Strings/Q023_CountSubstringsKDistinct.java) |
@@ -161,7 +161,7 @@
 | 157 | Sort a stack using recursion | Step 7.1: Get a Strong Hold | [Q007_SortStackRecursion](07-Recursion-and-Backtracking/Q007_SortStackRecursion.java) |
 | 158 | Reverse a stack using recursion | Step 7.1: Get a Strong Hold | [Q009_ReverseStackRecursion](07-Recursion-and-Backtracking/Q009_ReverseStackRecursion.java) |
 | 159 | Generate all binary strings | Step 7.2: Subsequences Pattern | [Q011_GenerateBinaryStrings](07-Recursion-and-Backtracking/Q011_GenerateBinaryStrings.java) |
-| 160 | Generate Paranthesis | Step 7.2: Subsequences Pattern | [Q013_GenerateParentheses](07-Recursion-and-Backtracking/Q013_GenerateParentheses.java) |
+| 160 | Generate Parenthesis | Step 7.2: Subsequences Pattern | [Q013_GenerateParentheses](07-Recursion-and-Backtracking/Q013_GenerateParentheses.java) |
 | 161 | Print all subsequences/Power Set | Step 7.2: Subsequences Pattern | [Q015_PowerSetSubsequences](07-Recursion-and-Backtracking/Q015_PowerSetSubsequences.java) |
 | 162 | Learn All Patterns of Subsequences (Theory) | Step 7.2: Subsequences Pattern | [Q017_SubsequencePatterns](07-Recursion-and-Backtracking/Q017_SubsequencePatterns.java) |
 | 163 | Count all subsequences with sum K | Step 7.2: Subsequences Pattern | [Q019_CountSubsequencesSumK](07-Recursion-and-Backtracking/Q019_CountSubsequencesSumK.java) |
@@ -204,7 +204,7 @@
 | 200 | Implement Queue using Stack | Step 9.1: Learning | [Q007_QueueUsingStack](09-Stack-and-Queue/Q007_QueueUsingStack.java) |
 | 201 | Implement stack using Linkedlist | Step 9.1: Learning | [Q009_StackUsingLinkedList](09-Stack-and-Queue/Q009_StackUsingLinkedList.java) |
 | 202 | Implement queue using Linkedlist | Step 9.1: Learning | [Q011_QueueUsingLinkedList](09-Stack-and-Queue/Q011_QueueUsingLinkedList.java) |
-| 203 | Check for balanced paranthesis | Step 9.1: Learning | [Q013_BalancedParentheses](09-Stack-and-Queue/Q013_BalancedParentheses.java) |
+| 203 | Check for balanced parenthesis | Step 9.1: Learning | [Q013_BalancedParentheses](09-Stack-and-Queue/Q013_BalancedParentheses.java) |
 | 204 | Implement Min Stack | Step 9.1: Learning | [Q015_MinStack](09-Stack-and-Queue/Q015_MinStack.java) |
 | 205 | Infix to Postfix Conversion using Stack | Step 9.2: Prefix, Infix, PostFix Conversion Problems | [Q017_InfixToPostfix](09-Stack-and-Queue/Q017_InfixToPostfix.java) |
 | 206 | Prefix to Infix Conversion | Step 9.2: Prefix, Infix, PostFix Conversion Problems | [Q019_PrefixToInfix](09-Stack-and-Queue/Q019_PrefixToInfix.java) |
@@ -263,7 +263,7 @@
 | 259 | Fractional Knapsack Problem | Step 12.1: Easy Problems | [Q003_FractionalKnapsack](12-Greedy-Algorithms/Q003_FractionalKnapsack.java) |
 | 260 | Greedy algorithm to find minimum number of coins | Step 12.1: Easy Problems | [Q005_MinimumCoinsGreedy](12-Greedy-Algorithms/Q005_MinimumCoinsGreedy.java) |
 | 261 | Lemonade Change | Step 12.1: Easy Problems | [Q007_LemonadeChange](12-Greedy-Algorithms/Q007_LemonadeChange.java) |
-| 262 | Valid Paranthesis Checker | Step 12.1: Easy Problems | [Q009_ValidParenthesisString](12-Greedy-Algorithms/Q009_ValidParenthesisString.java) |
+| 262 | Valid Parenthesis Checker | Step 12.1: Easy Problems | [Q009_ValidParenthesisString](12-Greedy-Algorithms/Q009_ValidParenthesisString.java) |
 | 263 | N meetings in one room | Step 12.2: Medium/Hard | [Q011_NMeetingsOneRoom](12-Greedy-Algorithms/Q011_NMeetingsOneRoom.java) |
 | 264 | Jump Game | Step 12.2: Medium/Hard | [Q013_JumpGame](12-Greedy-Algorithms/Q013_JumpGame.java) |
 | 265 | Jump Game 2 | Step 12.2: Medium/Hard | [Q015_JumpGameII](12-Greedy-Algorithms/Q015_JumpGameII.java) |
