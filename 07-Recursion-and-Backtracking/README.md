@@ -18,7 +18,7 @@ Questions are in one line: a Striver question, then a Love Babbar question, and 
 | 10 | Find Maximum number possible by doing at-most K swaps | Babbar #266 | [`Q010_MaxNumberKSwaps.java`](Q010_MaxNumberKSwaps.java) |
 | 11 | Generate all binary strings | Striver #159 | [`Q011_GenerateBinaryStrings.java`](Q011_GenerateBinaryStrings.java) |
 | 12 | Find if there is a path of more than k length from a source | Babbar #268 · Babbar #364 | [`Q012_PathMoreThanK.java`](Q012_PathMoreThanK.java) |
-| 13 | Generate Paranthesis | Striver #160 | [`Q013_GenerateParentheses.java`](Q013_GenerateParentheses.java) |
+| 13 | Generate Parenthesis | Striver #160 | [`Q013_GenerateParentheses.java`](Q013_GenerateParentheses.java) |
 | 14 | Longest Possible Route in a Matrix with Hurdles | Babbar #269 | [`Q014_LongestRouteHurdles.java`](Q014_LongestRouteHurdles.java) |
 | 15 | Print all subsequences/Power Set | Striver #161 · Babbar #56 | [`Q015_PowerSetSubsequences.java`](Q015_PowerSetSubsequences.java) |
 | 16 | Print all possible paths from top left to bottom right of a mXn matrix | Babbar #270 | [`Q016_AllPathsMatrix.java`](Q016_AllPathsMatrix.java) |
@@ -156,7 +156,7 @@ In a weighted undirected graph, is there a simple path from the source whose tot
 
 **Complexity:** Time O(n!) worst, Space O(n)  ·  **Code:** [`Q012_PathMoreThanK.java`](Q012_PathMoreThanK.java)
 
-### 13. Generate Paranthesis  ·  Striver #160
+### 13. Generate Parenthesis  ·  Striver #160
 
 Generate all combinations of n pairs of well-formed parentheses.
 
