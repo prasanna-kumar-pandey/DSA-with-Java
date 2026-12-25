@@ -27,7 +27,7 @@
 | 23 | find maximum product subarray | Array | [Q055_MaxProductSubarray](03-Arrays-and-Matrix/Q055_MaxProductSubarray.java) |
 | 24 | Find longest consecutive subsequence | Array | [Q040_LongestConsecutiveSequence](03-Arrays-and-Matrix/Q040_LongestConsecutiveSequence.java) |
 | 25 | Given an array of size n and a number k, find all elements that appear more than " n/k " times. | Array | [Q046_MajorityElementNBy3](03-Arrays-and-Matrix/Q046_MajorityElementNBy3.java) |
-| 26 | Maximum profit by buying and selling a share atmost twice | Array | [Q070_StockIII](16-Dynamic-Programming/Q070_StockIII.java) |
+| 26 | Maximum profit by buying and selling a share at most twice | Array | [Q070_StockIII](16-Dynamic-Programming/Q070_StockIII.java) |
 | 27 | Find whether an array is a subset of another array | Array | [Q014_ArraySubsetOfAnother](03-Arrays-and-Matrix/Q014_ArraySubsetOfAnother.java) |
 | 28 | Find the triplet that sum to a given value | Array | [Q047_ThreeSum](03-Arrays-and-Matrix/Q047_ThreeSum.java) |
 | 29 | Trapping Rain water problem | Array | [Q037_TrappingRainWater](09-Stack-and-Queue/Q037_TrappingRainWater.java) |
