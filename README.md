@@ -34,7 +34,7 @@ Each `.java` file is a single self-contained program:
 You only need **JDK 11 or newer**. No build tool, no dependencies.
 
 ```bash
-git clone https://github.com/prasanna6110/DSA-with-Java.git
+git clone https://github.com/prasanna-kumar-pandey/DSA-with-Java.git
 cd DSA-with-Java
 
 # run any single program directly (Java 11+ "source-file mode")
@@ -81,20 +81,20 @@ Tip: read the question in the header, try it yourself first, then compare with t
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
 ### More courses by me
 
 | Repository | Topic |
 |------------|-------|
-| [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) | Python, day-wise |
-| [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) | Machine Learning |
-| [Java-Zero-to-Advanced](https://github.com/prasanna6110/Java-Zero-to-Advanced) | Java language |
-| [CPP-Zero-to-Advanced](https://github.com/prasanna6110/CPP-Zero-to-Advanced) | C++ |
-| [C-Programming-Zero-to-Advanced](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) | C |
-| [SQL-Zero-to-Advanced](https://github.com/prasanna6110/SQL-Zero-to-Advanced) | SQL |
-| [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) | MATLAB |
-| [AgentML-Studio](https://github.com/prasanna6110/AgentML-Studio) | Multi-agent AutoML and RAG app |
+| [Python-Zero-to-Advanced](https://github.com/prasanna-kumar-pandey/Python-Zero-to-Advanced) | Python, day-wise |
+| [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna-kumar-pandey/Machine-Learning-Zero-to-Advanced) | Machine Learning |
+| [Java-Zero-to-Advanced](https://github.com/prasanna-kumar-pandey/Java-Zero-to-Advanced) | Java language |
+| [CPP-Zero-to-Advanced](https://github.com/prasanna-kumar-pandey/CPP-Zero-to-Advanced) | C++ |
+| [C-Programming-Zero-to-Advanced](https://github.com/prasanna-kumar-pandey/C-Programming-Zero-to-Advanced) | C |
+| [SQL-Zero-to-Advanced](https://github.com/prasanna-kumar-pandey/SQL-Zero-to-Advanced) | SQL |
+| [MATLAB-Zero-to-Advanced](https://github.com/prasanna-kumar-pandey/MATLAB-Zero-to-Advanced) | MATLAB |
+| [AgentML-Studio](https://github.com/prasanna-kumar-pandey/AgentML-Studio) | Multi-agent AutoML and RAG app |
 
 ⭐ If this repo helps you, please give it a star!
 
@@ -123,4 +123,4 @@ Tip: read the question in the header, try it yourself first, then compare with t
 
 ---
 
-Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna6110](https://github.com/prasanna6110)
+Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey)
